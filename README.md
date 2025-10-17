@@ -4,7 +4,7 @@ Normally, computing colored lighting would require excessive memory requirements
 This mod takes a compromising approach that calculates light colors instead for each chunk corner, and smoothly blends between them within the chunk.
 Although this solution is not perfect and does have noticeable issues, it achieves the general effect with minimal performance impact.
 
-This mod works entirely client-side for 1.18+ and requires both Fabric Loader and API.
+This mod works entirely client-side for 1.18.2+ and requires both Fabric Loader and API. 
 
 You can see some examples of the mod in action here:
 
@@ -33,3 +33,5 @@ Note that colors aren't represented exactly due to the color space being compres
 
 If `replace` is specified as true, the default values will be cleared.
 For any pack just adding to existing color mappings or just replacing specific entries, replace should be false.
+
+All supported versions: 1.7.10, 1.12.2, 1.16.5, 1.18.2, 1.19.3, 1.20.1, and 1.21.1
